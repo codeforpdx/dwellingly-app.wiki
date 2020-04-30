@@ -1,6 +1,6 @@
 ### Intro / Overview
 
-Code for PDX is building the Dwellingly app in conjuntion with [Join Organization](https://joinpdx.org/), a Portland nonprofit that works to help transition people out of houselessness. 
+Code for PDX is building the Dwellingly app in conjunction with [Join Organization](https://joinpdx.org/), a Portland nonprofit that works to help transition people out of houselessness. 
 
 Dwellingly will aid property managers in communicating with social workers, and will eventually aid in supporting both tenants and landlords with a more streamlined rental property process.
 
